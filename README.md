@@ -6,11 +6,12 @@ A machine learning web app that classifies SMS messages as **spam** or **not spa
 
 **Spam message**
 
-![Spam result](screenshots/spam.png)
+![Spam result](spam.png.png)
+
 
 **Normal message**
 
-![Not spam result](screenshots/not-spam.png)
+![Not spam result](not-spam.png.png)
 
 ## How it works
 
