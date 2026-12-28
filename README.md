@@ -2,6 +2,8 @@
 
 A machine learning web app that classifies SMS messages as **spam** or **not spam**.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://sms-spam-detector01.streamlit.app)
+
 ## Demo
 
 **Spam message**
